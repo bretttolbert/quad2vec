@@ -14,6 +14,7 @@
         "nodeenv",
         "numpy",
         "pycache",
+        "pypa",
         "pypi",
         "pytest",
         "pythonpath",
