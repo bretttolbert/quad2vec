@@ -1,0 +1,31 @@
+{
+    "cSpell.words": [
+        "CCOMP",
+        "deskew",
+        "envrc",
+        "fftfreq",
+        "flatnonzero",
+        "ifft",
+        "imread",
+        "IMREAD",
+        "interp",
+        "irfft",
+        "linalg",
+        "nodeenv",
+        "numpy",
+        "pycache",
+        "pypi",
+        "pytest",
+        "pythonpath",
+        "rfft",
+        "rfftfreq",
+        "rint",
+        "sdist",
+        "setuptools",
+        "Tolbert",
+        "vdot",
+        "venv"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "explorer.excludeGitIgnore": true
+}
